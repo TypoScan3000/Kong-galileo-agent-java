@@ -63,7 +63,7 @@ public class IPAddressParserUtil {
 	 *  if none of above headers set fall back to remote address
 	 *  
 	 * @param request
-	 * @return a <code>String</code> containing the the client IP address
+	 * @return a <code>String</code> containing the client IP address
 	 */
 	public static String getClientIPAddress(HttpServletRequest request) {
 		for (String header : headers) {

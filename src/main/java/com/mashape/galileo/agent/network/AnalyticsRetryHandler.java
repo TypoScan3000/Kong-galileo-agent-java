@@ -84,7 +84,7 @@ public class AnalyticsRetryHandler implements HttpRequestRetryHandler {
 		}
 		
 		if (exception instanceof NoHttpResponseException | exception instanceof SocketException | exception instanceof NoHttpResponseException) {
-			LOGGER.warn(String.format("flush rquest failed, Agent will try to resend the request. reson: (%s)", exception.getMessage()));
+			LOGGER.warn(String.format("flush request failed, Agent will try to resend the request. reason: (%s)", exception.getMessage()));
             return true;
         }
 

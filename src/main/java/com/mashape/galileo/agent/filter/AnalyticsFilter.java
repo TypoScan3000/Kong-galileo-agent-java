@@ -89,7 +89,7 @@ public class AnalyticsFilter implements Filter {
 	}
 
 	/**
-	 * Wraps the request and response for future read , chain the request and
+	 * Wraps the request and response for future read, chain the request and
 	 * finally send the compiled data in HAR format to Analytics server
 	 * 
 	 * @see RequestInterceptorWrapper
@@ -113,7 +113,7 @@ public class AnalyticsFilter implements Filter {
 	}
 
 	/**
-	 * A pool of of thread handles the data transfer to Analytics server
+	 * A pool of thread handles the data transfer to Analytics server
 	 * 
 	 * @param requestReceivedTime
 	 *            Date/Time when request received
@@ -123,7 +123,7 @@ public class AnalyticsFilter implements Filter {
 	 *            Http response intercepted by the filter
 	 * @param sendTime
 	 *            Time taken by filter to send the intercepted request to next
-	 *            sevlet/filter in chain
+	 *            servlet/filter in chain
 	 * @param waitTime
 	 *            Wait time before receiving the response
 	 * 
